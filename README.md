@@ -3,13 +3,13 @@
 
 ### Data & BI Specialist | Data Engineering | Software Development
 
-![Experience](https://img.shields.io/badge/Professional_Experience-9%2B_Years-0B1F3A?style=flat-square)
+![Experience](https://img.shields.io/badge/Professional_Experience-10%2B_Years-0B1F3A?style=flat-square)
 ![International](https://img.shields.io/badge/International_Experience-5_Years-2563EB?style=flat-square)
 ![Availability](https://img.shields.io/badge/Open_to_Work-Remote_%26_International-2EA44F?style=flat-square)
 
 ## About Me
 
-I'm a data and technology professional with over nine years of professional experience, including five years of international experience, supporting humanitarian operations across Tanzania, Poland and Ethiopia through assignments with UNHCR and UNOPS.
+I'm a data and technology professional with over ten years of professional experience, including five years of international experience, supporting humanitarian operations across Tanzania, Poland and Ethiopia through assignments with UNHCR and UNOPS.
 
 My experience spans data management, business intelligence, data analytics, database management, process automation and software development.
 
