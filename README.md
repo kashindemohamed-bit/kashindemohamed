@@ -15,7 +15,8 @@ My experience spans data management, business intelligence, data analytics, data
 
 I enjoy solving complex data challenges, transforming information into meaningful insights and building practical digital solutions that improve operational efficiency and support informed decision-making.
 
-I am also building SRF Digital Technology, an independent technology initiative focused on software development, data analytics, automation and digital innovation.
+
+I am also building [SRF Digital Technology](https://github.com/SRF-Digital-Technology), an independent technology initiative focused on software development, data analytics, automation and digital innovation.
 
 ## Technical Expertise
 
