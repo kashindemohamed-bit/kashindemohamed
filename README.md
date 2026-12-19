@@ -1,4 +1,3 @@
-
 # Hi, I'm Kashinde Mohamedi 👋
 
 ### Data & BI Specialist | Data Engineering | Software Development
@@ -15,8 +14,72 @@ My experience spans data management, business intelligence, data analytics, data
 
 I enjoy solving complex data challenges, transforming information into meaningful insights and building practical digital solutions that improve operational efficiency and support informed decision-making.
 
-
 I am also building [SRF Digital Technology](https://github.com/SRF-Digital-Technology), an independent technology initiative focused on software development, data analytics, automation and digital innovation.
+
+## Featured Projects
+
+### 1. Intelligent Data Matching Tool
+
+![Status](https://img.shields.io/badge/Status-Live_Demo-2EA44F?style=flat-square)
+![Version](https://img.shields.io/badge/Version-2.1-2563EB?style=flat-square)
+![Tests](https://img.shields.io/badge/Automated_Tests-17-2EA44F?style=flat-square)
+
+An interactive data matching and record linkage application designed to identify potential duplicate records, improve data quality and support structured data validation workflows.
+
+#### Key Features
+
+- Intelligent fuzzy name matching
+- Configurable date-of-birth matching
+- Duplicate detection and candidate ranking
+- Automated classification and manual review indicators
+- Interactive analytics dashboard
+- CSV and Excel import and export
+- Formatted multi-sheet Excel reports
+
+#### Performance & Validation
+
+| Metric | Synthetic Benchmark Result |
+|---|---:|
+| Largest dataset comparison | 1,000,000 possible comparisons |
+| Processing time | 5.07 seconds |
+| Candidate precision | 94.51% |
+| Candidate recall | 100% |
+| Confirmed match precision | 100% |
+| Automated tests | 17 |
+
+Performance and accuracy metrics are based on synthetic datasets and do not represent guaranteed production results.
+
+**Technology Stack:** Python, Streamlit, Pandas, RapidFuzz, OpenPyXL and Pytest.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://intelligent-data-matching.streamlit.app)
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/kashindemohamed-bit/python-data-matching-tool)
+
+Explore the live application using fictional sample datasets. No local installation is required.
+
+---
+
+### 2. Chagua App
+
+![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)
+![Platform](https://img.shields.io/badge/Platform-Cross_Platform-02569B?style=flat-square)
+
+Chagua App is a cross-platform mobile commerce and delivery application designed to connect customers, local businesses and delivery service providers in Tanzania.
+
+The application is being developed under [SRF Digital Technology](https://github.com/SRF-Digital-Technology).
+
+#### Key Features
+
+- Mobile commerce and digital ordering
+- Location services and business discovery
+- Shopping cart and checkout
+- Real-time order tracking
+- Customer and rider delivery verification
+- Order history and management
+- Backend API integration and database management
+
+**Technology Stack:** Flutter, Dart, Python, FastAPI, PostgreSQL and REST APIs.
+
+The application is currently under development.
 
 ## Technical Expertise
 
@@ -43,6 +106,7 @@ I am also building [SRF Digital Technology](https://github.com/SRF-Digital-Techn
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-374151?style=for-the-badge)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
 ### Automation & Development Tools
 
@@ -62,27 +126,8 @@ I am also building [SRF Digital Technology](https://github.com/SRF-Digital-Techn
 - Automated operational workflows using Microsoft Power Automate and system integrations.
 - Developed digital data collection, monitoring and reporting tools.
 - Designed and developed mobile application features and backend services using modern software development technologies.
+- Developed and deployed an interactive Python data matching application with automated testing and performance benchmarking.
 - Collaborated with international and multicultural teams across different country operations.
-
-## Featured Project: Chagua App
-
-![Status](https://img.shields.io/badge/Status-In_Development-orange)
-
-Chagua App is a cross-platform mobile commerce and delivery application designed to connect customers, local businesses and delivery service providers in Tanzania.
-
-The application is being developed under SRF Digital Technology.
-
-### Key Features
-
-- Mobile commerce and digital ordering
-- Location services and business discovery
-- Shopping cart and checkout
-- Real-time order tracking
-- Customer and rider delivery verification
-- Order history and management
-- Backend API integration and database management
-
-**Technology Stack:** Flutter, Dart, Python, FastAPI, PostgreSQL and REST APIs.
 
 ## Technical Portfolio
 
@@ -97,7 +142,7 @@ My portfolio focuses on practical projects in:
 - REST API and backend development
 - Mobile application development
 
-Selected projects will be published progressively using synthetic or publicly available datasets.
+Additional projects will be published progressively using synthetic or publicly available datasets.
 
 ## Education
 
@@ -118,6 +163,8 @@ Available from 1 January 2027 for remote and international opportunities, consul
 ## Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kashinde_Mohamedi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kashinde-mohamedi-32539a84/)
+
+[![SRF Digital Technology](https://img.shields.io/badge/SRF_Digital_Technology-GitHub-0B1F3A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SRF-Digital-Technology)
 
 ---
 
