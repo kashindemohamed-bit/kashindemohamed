@@ -1,171 +1,284 @@
-# Hi, I'm Kashinde Mohamedi 👋
+# Intelligent Data Matching Tool
 
-### Data & BI Specialist | Data Engineering | Software Development
-
-![Experience](https://img.shields.io/badge/Professional_Experience-10%2B_Years-0B1F3A?style=flat-square)
-![International](https://img.shields.io/badge/International_Experience-5_Years-2563EB?style=flat-square)
-![Availability](https://img.shields.io/badge/Open_to_Work-Remote_%26_International-2EA44F?style=flat-square)
-
-## About Me
-
-I'm a data and technology professional with over ten years of professional experience, including five years of international experience, supporting humanitarian operations across Tanzania, Poland and Ethiopia through assignments with UNHCR and UNOPS.
-
-My experience spans data management, business intelligence, data analytics, database management, process automation and software development.
-
-I enjoy solving complex data challenges, transforming information into meaningful insights and building practical digital solutions that improve operational efficiency and support informed decision-making.
-
-I am also building [SRF Digital Technology](https://github.com/SRF-Digital-Technology), an independent technology initiative focused on software development, data analytics, automation and digital innovation.
-
-## Featured Projects
-
-### 1. Intelligent Data Matching Tool
-
-![Status](https://img.shields.io/badge/Status-Live_Demo-2EA44F?style=flat-square)
 ![Version](https://img.shields.io/badge/Version-2.1-2563EB?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Tests](https://img.shields.io/badge/Automated_Tests-17-2EA44F?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+![Deployment](https://img.shields.io/badge/Deployment-Live-2EA44F?style=flat-square)
 
-An interactive data matching and record linkage application designed to identify potential duplicate records, improve data quality and support structured data validation workflows.
+An independent Python-based application for intelligent record linkage, fuzzy matching, duplicate detection, data validation and data quality management.
 
-#### Key Features
-
-- Intelligent fuzzy name matching
-- Configurable date-of-birth matching
-- Duplicate detection and candidate ranking
-- Automated classification and manual review indicators
-- Interactive analytics dashboard
-- CSV and Excel import and export
-- Formatted multi-sheet Excel reports
-
-#### Performance & Validation
-
-| Metric | Synthetic Benchmark Result |
-|---|---:|
-| Largest dataset comparison | 1,000,000 possible comparisons |
-| Processing time | 5.07 seconds |
-| Candidate precision | 94.51% |
-| Candidate recall | 100% |
-| Confirmed match precision | 100% |
-| Automated tests | 17 |
-
-Performance and accuracy metrics are based on synthetic datasets and do not represent guaranteed production results.
-
-**Technology Stack:** Python, Streamlit, Pandas, RapidFuzz, OpenPyXL and Pytest.
+## Live Application
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://intelligent-data-matching.streamlit.app)
-[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/kashindemohamed-bit/python-data-matching-tool)
 
-Explore the live application using fictional sample datasets. No local installation is required.
+**[Open Live Application](https://intelligent-data-matching.streamlit.app)**
 
----
+Explore the interactive application using fictional sample datasets. No local installation is required.
 
-### 2. Chagua App
+## Project Overview
 
-![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)
-![Platform](https://img.shields.io/badge/Platform-Cross_Platform-02569B?style=flat-square)
+The Intelligent Data Matching Tool is designed to compare two datasets, identify potential matching records, detect duplicates and support structured data validation workflows.
 
-Chagua App is a cross-platform mobile commerce and delivery application designed to connect customers, local businesses and delivery service providers in Tanzania.
+The application combines fuzzy name matching, configurable date-of-birth validation, weighted scoring and duplicate detection to help users identify records requiring further review.
 
-The application is being developed under [SRF Digital Technology](https://github.com/SRF-Digital-Technology).
+## Key Features
 
-#### Key Features
+- Interactive Streamlit dashboard
+- Excel and CSV file upload
+- Flexible dataset column mapping
+- Intelligent fuzzy name matching
+- Name normalization and reordered-name matching
+- Configurable date-of-birth tolerance
+- Adjustable matching thresholds and scoring weights
+- Candidate ranking and ambiguity detection
+- Duplicate record detection
+- Automated match classification
+- Manual review indicators
+- Interactive matching results
+- CSV and formatted Excel exports
+- Synthetic sample datasets
+- Automated testing and performance benchmarking
 
-- Mobile commerce and digital ordering
-- Location services and business discovery
-- Shopping cart and checkout
-- Real-time order tracking
-- Customer and rider delivery verification
-- Order history and management
-- Backend API integration and database management
-
-**Technology Stack:** Flutter, Dart, Python, FastAPI, PostgreSQL and REST APIs.
-
-The application is currently under development.
-
-## Technical Expertise
-
-### Data Analytics & Business Intelligence
+## Technology Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
-![DAX](https://img.shields.io/badge/DAX-E8790B?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power_Query-107C41?style=for-the-badge)
-
-### Database Management & Data Engineering
-
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-A42E2B?style=for-the-badge&logo=sqlalchemy&logoColor=white)
-
-### Software & Mobile Application Development
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-374151?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![RapidFuzz](https://img.shields.io/badge/RapidFuzz-2563EB?style=for-the-badge)
+![OpenPyXL](https://img.shields.io/badge/OpenPyXL-217346?style=for-the-badge)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-
-### Automation & Development Tools
-
-![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Microsoft Dynamics](https://img.shields.io/badge/Microsoft_Dynamics-002050?style=for-the-badge)
-![KoboToolbox](https://img.shields.io/badge/KoboToolbox-2478CC?style=for-the-badge)
-![ActivityInfo](https://img.shields.io/badge/ActivityInfo-008080?style=for-the-badge)
 
-## Professional Experience & Achievements
+## Application Workflow
 
-- Developed interactive Power BI dashboards supporting operational monitoring, strategic reporting and management decisions.
-- Designed advanced SQL queries and data models for complex data analysis and reporting.
-- Developed automated data matching and deduplication solutions using Python and Streamlit.
-- Supported large-scale data quality, validation and integrity initiatives.
-- Automated operational workflows using Microsoft Power Automate and system integrations.
-- Developed digital data collection, monitoring and reporting tools.
-- Designed and developed mobile application features and backend services using modern software development technologies.
-- Developed and deployed an interactive Python data matching application with automated testing and performance benchmarking.
-- Collaborated with international and multicultural teams across different country operations.
+1. Select the built-in synthetic sample datasets or upload two CSV or XLSX files.
+2. Map the relevant name and date-of-birth columns.
+3. Configure matching thresholds, weights and date tolerance.
+4. Run the matching engine.
+5. Review suggested matches, duplicate indicators and alternative candidates.
+6. Export the results to CSV or formatted Excel.
 
-## Technical Portfolio
+The default 14-row sample produces:
 
-My portfolio focuses on practical projects in:
+| Classification | Records |
+|---|---:|
+| Confirmed Match | 3 |
+| Potential Match | 3 |
+| Review Required | 7 |
+| No Match | 1 |
+| Total | 14 |
 
-- Business intelligence and interactive dashboards
-- Advanced SQL and data engineering
-- Python data analytics
-- Automated data matching and deduplication
-- Data quality and validation
-- Business process automation
-- REST API and backend development
-- Mobile application development
+## Matching Methodology
 
-Additional projects will be published progressively using synthetic or publicly available datasets.
+Names are normalized for punctuation, case and spacing. Exact normalized token sets, including reordered names and retaining token multiplicity, receive a score of 100.
 
-## Education
+Other names are compared using normalized Indel similarity across the full string and sorted tokens. RapidFuzz accelerates this calculation, while the Python fallback computes the same Indel similarity.
 
-- MSc Data Science — University of London (Ongoing)
-- BSc Computer Science — University of Dodoma
+Date-of-birth scores are 100 for exact dates and decrease by 10 points per day within the selected tolerance. Missing, invalid or out-of-tolerance dates score zero.
 
-## Professional Availability
+The weighted matching score is not a probability of identity.
 
-Available from 1 January 2027 for remote and international opportunities, consulting and project-based collaborations.
+### Match Classification
 
-- Data Analyst / Data Specialist
-- Business Intelligence Developer
-- Data Engineering
-- Data Management
-- Information Management
-- Software and Application Development
+| Classification | Description |
+|---|---|
+| Confirmed Match | Equivalent normalized names and exact DOB, meeting the threshold without detected ambiguity or duplicate concerns. |
+| Potential Match | Sufficient matching evidence with a name variation or near-date difference. |
+| Review Required | Strong name evidence with DOB discrepancies, missing information, ambiguity, repeated records or duplicate concerns. Missing source names also require review. |
+| No Match | Insufficient evidence to establish a suggested match. Alternative candidates may still appear. |
 
-## Let's Connect
+All results preserve the original source columns and provide review reasons.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kashinde_Mohamedi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kashinde-mohamedi-32539a84/)
+Overlapping output labels are renamed only when necessary. Separate repeated-input, reference-duplicate and shared-reference flags make overlapping issues visible.
 
-[![SRF Digital Technology](https://img.shields.io/badge/SRF_Digital_Technology-GitHub-0B1F3A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SRF-Digital-Technology)
+Neither the application nor the matching engine modifies or merges input records.
+
+## Performance & Validation
+
+The Intelligent Data Matching Tool has been evaluated using reproducible synthetic datasets with known reference matches.
+
+### Benchmark Results
+
+| Metric | Small Test | Medium Test | Large Test |
+|---|---:|---:|---:|
+| Input Records | 100 | 500 | 1,000 |
+| Reference Records | 100 | 500 | 1,000 |
+| Possible Comparisons | 10,000 | 250,000 | 1,000,000 |
+| Processing Time | 0.0544s | 1.3163s | 5.0671s |
+| Candidate Precision | 94.44% | 94.65% | 94.44% |
+| Candidate Recall | 100% | 100% | 100% |
+| Confirmed Match Precision | 100% | 100% | 100% |
+| Expected Review Flag Rate | 100% | 100% | 100% |
+| Missed Correct Candidates | 0 | 0 | 0 |
+
+### Benchmark Highlights
+
+- Processed one million possible record comparisons in approximately five seconds.
+- Evaluated 1,600 input records across three synthetic benchmark runs.
+- Completed 1.26 million possible record comparisons.
+- Achieved 94.51% combined candidate precision.
+- Successfully retrieved all 1,360 known reference matches.
+- Correctly classified all 720 confirmed matches.
+- Flagged all 320 deliberately constructed review cases.
+- Identified 80 reference duplicate flags across benchmark runs.
+
+Benchmarks were conducted on a MacBook Pro using Python 3.12 and RapidFuzz 4.0.1.
+
+Processing times exclude file loading, dashboard rendering and report generation. These results are based on synthetic datasets and do not represent guaranteed accuracy on production data.
+
+## Automated Testing
+
+The project includes 17 automated tests covering:
+
+- Exact and fuzzy name matching
+- Name normalization and reordered names
+- Date-of-birth validation
+- Configurable matching weights
+- Duplicate record detection
+- Ambiguous candidate handling
+- Missing and invalid data
+- Output column collision handling
+- Excel report formatting
+- Spreadsheet formula injection prevention
+
+Run the automated tests:
+
+```bash
+python -m pytest -v
+```
+
+### Reproduce the Benchmarks
+
+The included benchmarking script generates synthetic datasets with known reference matches.
+
+```bash
+python benchmark.py --size 100
+python benchmark.py --size 500
+python benchmark.py --size 1000
+```
+
+## Installation & Local Deployment
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/kashindemohamed-bit/python-data-matching-tool.git
+cd python-data-matching-tool
+```
+
+### 2. Create a virtual environment
+
+Use Python 3.12 or a compatible Python environment.
+
+```bash
+python3 -m venv .venv
+```
+
+Activate the environment on macOS or Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+### 3. Install dependencies
+
+```bash
+python -m pip install streamlit pandas rapidfuzz openpyxl pytest
+```
+
+### 4. Run automated tests
+
+```bash
+python -m pytest -q
+```
+
+### 5. Launch the application
+
+```bash
+python -m streamlit run app.py
+```
+
+Open the local application in your browser using:
+
+http://localhost:8501
+
+## Project Structure
+
+- `app.py`: Streamlit interface, file import/export, column mapping and configurable matching rules.
+- `matcher.py`: Independent matching engine and duplicate detection.
+- `reporting.py`: Collision-safe output columns, CSV safety and formatted Excel reporting.
+- `benchmark.py`: Reproducible synthetic performance and validation benchmarks.
+- `requirements.txt`: Python project dependencies.
+- `tests/`: Automated matching and reporting tests.
+- `.streamlit/config.toml`: Application theme configuration.
+- `sample_data/`: Synthetic input and reference CSV datasets.
+- `README.md`: Project documentation.
+- `LICENSE`: MIT license.
+
+## Reporting & Export
+
+The application supports CSV and formatted Excel exports.
+
+The Excel report includes four worksheets:
+
+- Results
+- Candidates
+- Settings
+- Summary
+
+Reports include filtering, frozen headers and color-coded match classifications.
+
+Select **Prepare formatted Excel** before downloading the formatted report.
+
+## Deployment
+
+The application is deployed on Streamlit Community Cloud and connected to this GitHub repository.
+
+**Application URL:**
+
+https://intelligent-data-matching.streamlit.app
+
+**Current version:** 2.1
+
+**Deployment status:** Live demonstration
+
+## Future Development
+
+- Advanced candidate blocking and indexing
+- Large-scale dataset matching
+- Parallel processing
+- Extended matching criteria
+- Enhanced review workflows
+
+## Scope & Data Privacy
+
+This prototype compares every input/reference pair and restricts runs to one million comparisons.
+
+It is an independent portfolio demonstration and not a production identity-resolution system.
+
+Use only fictional or synthetic data when interacting with the public application.
+
+No sensitive or employer-owned data, internal system connections or confidential source code should be published or uploaded.
+
+Review all suggested matches before using the results. Dates are parsed as ISO or the selected DMY/MDY order. Use dates with four-digit years.
+
+## License
+
+This project is licensed under the MIT License.
+
+See the LICENSE file for details.
 
 ---
 
-Passionate about technology, continuous learning and building digital solutions that make a meaningful impact.
+## Developer
+
+**Kashinde Mohamedi Hassani**
+
+Data & BI Specialist | Data Engineering | Software Development
+
+Passionate about transforming complex data into meaningful insights and developing practical digital solutions.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kashindemohamed-bit)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kashinde_Mohamedi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kashinde-mohamedi-32539a84/)
